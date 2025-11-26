@@ -25,11 +25,22 @@
 
   // Configure tool-specific properties.
   // "customizations": {},
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Shopify.ruby-lsp",  // Ruby LSP for IntelliSense
+        "rebornix.Ruby",     // Syntax highlighting
+        "bradlc.vscode-tailwindcss"  // If using Tailwind
+      ]
+    }
+  },
 
   // Uncomment to connect as root instead. More info: https://containers.dev/implementors/json_reference/#remoteUser.
   // "remoteUser": "root",
 
 
   // Use 'postCreateCommand' to run commands after the container is created.
-  "postCreateCommand": "bin/setup --skip-server"
+  "postCreateCommand": "bundle install && rails db:setup"
+
+"
 }
